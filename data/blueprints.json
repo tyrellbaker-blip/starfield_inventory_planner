@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Weapon Mod: Stabilizing Stock",
+    "requirements": {
+      "Adhesive": 2,
+      "Aluminum": 3,
+      "Polymer": 1
+    },
+    "notes": "Example blueprint. Replace with your own from your game."
+  },
+  {
+    "name": "Outpost: Power Generator (Basic)",
+    "requirements": {
+      "Aluminum": 5,
+      "Iron": 4,
+      "Tungsten": 2
+    },
+    "notes": "Example only; adjust to actual in-game recipe you use."
+  }
+]
